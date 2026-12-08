@@ -1,76 +1,63 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Jersey+10+Charted&size=40&pause=1000&color=AE63F7&width=435&lines=Hi%2C+I'm+Anna+Ha!+)](https://git.io/typing-svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=30&pause=1200&color=D5FF63&width=640&lines=Hi%2C+I%27m+Anna.;I+make+computers+look+at+things.">
+  <img alt="Hi, I'm Anna. I make computers look at things." src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=30&pause=1200&color=000000&width=640&lines=Hi%2C+I%27m+Anna.;I+make+computers+look+at+things.">
+</picture>
 
-I'm a 3rd year Computer Science and Engineering student at Sogang University in Seoul with professional software development experience across web, mobile, backend, and AI-powered educational products.
+I study computer science at Sogang University in Seoul. Before that I was a software engineer at Learn Korean In Korean, working on a learning website and an AI conversation app.
 
-I'm currently focusing on computer vision, machine learning, and software engineering, while building on my previous experience developing production software.
+I’m looking for internships in product engineering or applied AI, ideally with computer vision.
 
-I enjoy building practical software, learning how things work in depth, and working on projects that can be useful to people.
+## Things I’ve built
 
-## What I've Been Building
+### [VisionX](https://github.com/ha-anna/VisionX_CXR-CAD)
 
-### VisionX CXR-CAD
+A student prototype that reads a chest X-ray, scores 14 findings and shows a heatmap for each. I led the team of five and built the API, the dashboard and the deployment, with a median server time of 353 ms per image for scores. The ten-model ensemble reached 0.848 mean AUROC on a held-out NIH test set. [Read the case study](https://haanna.com/#case-visionx).
 
-> A multi-label chest X-ray disease detection system using the NIH ChestX-ray14 dataset. The project explores medical image classification, class imbalance, model evaluation, explainability, and deployment.
+`Python` `PyTorch` `DenseNet-121` `EfficientNet-B0` `Grad-CAM` `FastAPI` `Streamlit` `Docker` `GitHub Actions`
 
-**Python • PyTorch • DenseNet • EfficientNet • Grad-CAM • FastAPI • Streamlit**
+### [Knowledge Agent](https://github.com/ha-anna/knowledge-agent) (in progress)
 
-### ASL MediaPipe Recognition
+A backend that answers questions about documents you upload. It splits them into chunks, searches them by meaning, reranks the results and keeps track of the conversation. I’m building it on my own, with the language model running locally.
 
-> Real-time ASL alphabet recognition using MediaPipe hand landmarks and neural network classification. A follow-up to my CNN-based ASL project, focused on a lighter and more efficient approach than raw-image classification.
+`Python` `FastAPI` `ChromaDB` `all-MiniLM-L6-v2` `cross-encoder reranking` `Ollama` `Docker Compose`
 
-**JavaScript • MediaPipe • Computer Vision • Machine Learning**
+### [Agent Skill Eval](https://github.com/ha-anna/agent-skill-eval) (in progress)
 
-### ASCII Art Camera
+Tests how well a language model routes a request to a skill. Each labeled example says which skill should be picked, or that none should.
 
-> A real-time webcam application that transforms video frames into ASCII art using C++ and openFrameworks.
+`Python` `JSONL test cases` `LLM evaluation`
 
-**C++ • openFrameworks • Real-time Image Processing**
+### [ASCII Art Camera](https://github.com/ha-anna/ASCII_art_app)
 
-### ASL Gesture Recognition
+Your webcam, but made of text. It converts live video or still images into ASCII art in real time.
 
-> A convolutional neural network for American Sign Language alphabet recognition, built as a university deep learning project.
+`C++` `openFrameworks` `image processing`
 
-**Python • PyTorch • Computer Vision • Deep Learning**
+### [ASL Alphabet Recognition](https://github.com/ha-anna/asl-alphabet-recognition)
 
-### Knowledge Agent
+A convolutional neural network that recognizes letters of the American Sign Language alphabet from images. I built it as a course project.
 
-> A RAG backend built from scratch to explore document retrieval, embeddings, vector search, and backend architecture.
+`Python` `PyTorch` `CNN`
 
-**Python • FastAPI • ChromaDB • Ollama • Docker**
+### [Meowodoro](https://github.com/ha-anna/meowodoro)
 
-### Meowodoro
+A desktop pomodoro timer that meows.
 
-> A playful desktop Pomodoro timer built with Electron.
+`Electron` `JavaScript` `HTML` `CSS`
 
-**Electron • JavaScript • HTML • CSS**
+## What I work with
 
-## Tech Stack
+| | |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=D5FF63) ![C](https://img.shields.io/badge/C-000?style=flat-square&logo=c&logoColor=D5FF63) ![C++](https://img.shields.io/badge/C%2B%2B-000?style=flat-square&logo=cplusplus&logoColor=D5FF63) ![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=D5FF63) ![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&logo=javascript&logoColor=D5FF63) ![Dart](https://img.shields.io/badge/Dart-000?style=flat-square&logo=dart&logoColor=D5FF63) ![Swift](https://img.shields.io/badge/Swift-000?style=flat-square&logo=swift&logoColor=D5FF63) |
+| **ML and vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-000?style=flat-square&logo=pytorch&logoColor=D5FF63) ![OpenCV](https://img.shields.io/badge/OpenCV-000?style=flat-square&logo=opencv&logoColor=D5FF63) ![MediaPipe](https://img.shields.io/badge/MediaPipe-000?style=flat-square&logo=mediapipe&logoColor=D5FF63) ![scikit-learn](https://img.shields.io/badge/scikit--learn-000?style=flat-square&logo=scikitlearn&logoColor=D5FF63) |
+| **LLM apps** | ![ChromaDB](https://img.shields.io/badge/ChromaDB-000?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000?style=flat-square&logo=ollama&logoColor=D5FF63) |
+| **Apps and backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-000?style=flat-square&logo=fastapi&logoColor=D5FF63) ![Streamlit](https://img.shields.io/badge/Streamlit-000?style=flat-square&logo=streamlit&logoColor=D5FF63) ![Node.js](https://img.shields.io/badge/Node.js-000?style=flat-square&logo=nodedotjs&logoColor=D5FF63) ![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react&logoColor=D5FF63) ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=D5FF63) ![Vue](https://img.shields.io/badge/Vue-000?style=flat-square&logo=vuedotjs&logoColor=D5FF63) ![Flutter](https://img.shields.io/badge/Flutter-000?style=flat-square&logo=flutter&logoColor=D5FF63) ![SwiftUI](https://img.shields.io/badge/SwiftUI-000?style=flat-square&logo=swift&logoColor=D5FF63) |
+| **Tools** | ![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=D5FF63) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-000?style=flat-square&logo=githubactions&logoColor=D5FF63) ![AWS](https://img.shields.io/badge/AWS-000?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-000?style=flat-square&logo=linux&logoColor=D5FF63) ![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=D5FF63) |
 
-**Languages**
 
-C • C++ • Python • JavaScript • TypeScript • Dart • Swift
+## Away from the keyboard
 
-**Machine Learning & Computer Vision**
+I co-host the weekly [freeCodeCamp Seoul](https://www.meetup.com/fccseoul/) meetups, so come say hi. I speak Polish, English and Korean.
 
-PyTorch • MediaPipe • OpenCV • scikit-learn
-
-**Backend & Application Development**
-
-FastAPI • Node.js • React • Vue • Flutter • SwiftUI
-
-**Tools & Platforms**
-
-Git • Docker • GitHub Actions • AWS • Linux
-
-## Currently
-
-- 🩻 Building a multi-label chest X-ray disease detection system for my capstone project
-- 🌱 Exploring computer vision and machine learning through coursework and personal projects
-- 🤝 Helping organize weekly freeCodeCamp Seoul meetups and attending local tech events
-- 🔎 Looking for Software Engineering / Machine Learning / Computer Vision internship opportunities
-
-## 💡 What I Care About
-
-I'm especially interested in building software that is useful, efficient, accessible, and well-engineered.
-
-I enjoy working on projects where technical depth can make systems more practical, reliable, and easier for people to use.
+[haanna.com](https://haanna.com) · [LinkedIn](https://www.linkedin.com/in/ha-anna/)
